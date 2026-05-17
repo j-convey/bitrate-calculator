@@ -2,7 +2,7 @@ import React, { useState, useCallback } from 'react';
 import InputGroup from './InputGroup';
 import EncodingOptions from './EncodingOptions';
 import Results from './Results';
-import { calculateAdjustedBitrate, extractVideoMetadata, defaultEncoding, defaultResolution } from '../utils/bitrateCalculations';
+import { calculateAdjustedBitrate, extractVideoMetadata } from '../utils/bitrateCalculations';
 
 function BitrateCalculator({ setIsDragging }) {
     const [hours, setHours] = useState(0);
